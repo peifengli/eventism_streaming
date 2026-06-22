@@ -1,0 +1,15 @@
+[sqlfluff]
+templater = dbt
+dialect = snowflake
+
+[sqlfluff:templater:dbt]
+project_dir = data-transformation/eventsim_elt
+profiles_dir = data-transformation/eventsim_elt
+profile = eventsim_elt
+target = ci
+
+[sqlfluff:templater:jinja]
+apply_dbt_builtins = True
+
+[sqlfluff:rules:L029]
+ignore_words = first_name, last_name

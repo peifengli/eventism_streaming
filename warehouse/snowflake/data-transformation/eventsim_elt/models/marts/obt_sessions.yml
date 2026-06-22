@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: obt_sessions
+    columns:
+      - name: user_key
+      - name: session_key
+      - name: artist_name
+      - name: song_name
+      - name: page_name
+      - name: city
+      - name: first_name
+      - name: last_name
+      - name: gender
+      - name: item_in_session
+      - name: user_subscription_level
+      - name: user_agent
+      - name: zip_number
+      - name: state_of_residence
+      - name: latitude
+      - name: longitude
+      - name: authentication_status
+      - name: http_method
+      - name: session_date

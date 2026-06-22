@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: fct_sessions
+    columns:
+      - name: artist_key
+      - name: user_key
+      - name: session_key
+      - name: session_date
